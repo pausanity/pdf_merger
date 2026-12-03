@@ -1,0 +1,10 @@
+{
+  "staging_dir": "selected_pdfs",
+  "output_dir": "output_pdfs",
+  "logs_dir": "logs",
+  "output_filename": "merged_selected.pdf",
+  "merge_all_in_folder": true,
+  "sort_by": "name",
+  "max_size_mb": 13.5,
+  "ordered_files": []
+}
